@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Executive AI Transformation Handbook v5 Premium Edition — Dr. J</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700;800;900&display=swap');
+    :root{
+      --navy:#0B2545;
+      --blue:#134E8A;
+      --gold:#C89B3C;
+      --ink:#152033;
+      --muted:#64748B;
+      --paper:#FFFFFF;
+      --soft:#F5F7FA;
+      --line:#E2E8F0;
+      --green:#0F766E;
+      --red:#B91C1C;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      background:#EEF2F7;
+      color:var(--ink);
+      font-family:'Inter','Noto Sans Thai',sans-serif;
+      line-height:1.68;
+    }
+    .thai{font-family:'Noto Sans Thai','Inter',sans-serif}
+    .book{
+      max-width:1220px;
+      margin:30px auto;
+      background:var(--paper);
+      border-radius:26px;
+      overflow:hidden;
+      box-shadow:0 25px 70px rgba(15,23,42,.14);
+    }
+    .hero{
+      background:
+        radial-gradient(circle at 90% 12%, rgba(200,155,60,.30), transparent 32%),
+        radial-gradient(circle at 10% 85%, rgba(19,78,138,.55), transparent 35%),
+        linear-gradient(135deg,#071B31 0%,#0B2545 45%,#123B66 100%);
+      color:white;
+    }
+    .section{padding:42px 52px;border-bottom:1px solid var(--line)}
+    .section.alt{background:#F8FAFC}
+    h1,h2,h3,h4{letter-spacing:-.02em}
+    h2{color:var(--navy);font-weight:900;font-size:34px;margin:0}
+    h3{color:var(--navy);font-weight:800;font-size:23px;margin:0}
+    .gold-line{width:62px;height:5px;border-radius:999px;background:var(--gold)}
+    .card{
+      background:white;
+      border:1px solid var(--line);
+      border-radius:18px;
+      box-shadow:0 8px 24px rgba(15,23,42,.045);
+    }
+    .blue-card{
+      background:linear-gradient(180deg,#F8FBFF 0%,#FFFFFF 100%);
+      border:1px solid #D6E6F7;
+      border-radius:18px;
+    }
+    .gold-card{
+      background:linear-gradient(180deg,#FFFCF4 0%,#FFFFFF 100%);
+      border:1px solid #F3DCA8;
+      border-radius:18px;
+    }
+    .dark-card{
+      background:linear-gradient(135deg,#0B2545 0%,#143B63 100%);
+      color:white;
+      border-radius:20px;
+    }
+    .tag{
+      display:inline-block;
+      padding:6px 12px;
+      border-radius:999px;
+      border:1px solid rgba(200,155,60,.38);
+      background:rgba(200,155,60,.08);
+      color:#7A5A19;
+      font-size:12px;
+      font-weight:800;
+      margin:3px;
+    }
+    .mini-label{
+      font-size:11px;
+      letter-spacing:.10em;
+      text-transform:uppercase;
+      font-weight:900;
+      color:var(--muted);
+    }
+    .answer-th{
+      border-left:5px solid var(--blue);
+      background:#F8FBFF;
+      border-radius:14px;
+      padding:20px;
+    }
+    .answer-en{
+      border-left:5px solid var(--gold);
+      background:#FFFDF7;
+      border-radius:14px;
+      padding:20px;
+    }
+    .risk{
+      border-left:5px solid var(--red);
+      background:#FFF7F7;
+      border-radius:14px;
+      padding:18px;
+    }
+    .win{
+      border-left:5px solid var(--green);
+      background:#F0FDFA;
+      border-radius:14px;
+      padding:18px;
+    }
+    .toc a{display:block;padding:8px 0;color:#0B2545;text-decoration:none;border-bottom:1px dashed #CBD5E1}
+    .toc a:hover{color:#C89B3C}
+    table{border-collapse:collapse;width:100%}
+    th,td{border:1px solid #CBD5E1;padding:11px;vertical-align:top}
+    th{background:#F1F5F9;color:#0B2545}
+    .pagebreak{page-break-inside:avoid}
+    .print-note{display:none}
+    @media print{
+      body{background:white}
+      .book{margin:0;max-width:none;border-radius:0;box-shadow:none}
+      .section{padding:28px 34px}
+      .card,.blue-card,.gold-card{box-shadow:none}
+      .no-print{display:none}
+      .print-note{display:block}
+    }
+  </style>
+</head>
+<body>
+<main class="book">
+  <!-- COVER -->
+  <section class="hero section">
+    <div class="grid md:grid-cols-2 gap-10 items-end">
+      <div>
+        <div class="text-amber-200 uppercase tracking-[0.26em] text-sm font-black mb-5">Premium Executive Handbook v5</div>
+        <h1 class="text-5xl md:text-7xl font-black leading-tight">AI Transformation<br/>Interview Handbook</h1>
+        <p class="thai text-xl md:text-2xl text-slate-200 mt-6 max-w-3xl">
+          คู่มือซ้อมสัมภาษณ์ระดับ VP / Head สำหรับ Data, Analytics และ AI Transformation
+        </p>
+        <div class="flex flex-wrap gap-2 mt-8">
+          <span class="px-4 py-2 rounded-full bg-white/15 text-sm font-bold">True</span>
+          <span class="px-4 py-2 rounded-full bg-white/15 text-sm font-bold">CMG</span>
+          <span class="px-4 py-2 rounded-full bg-white/15 text-sm font-bold">SCG</span>
+          <span class="px-4 py-2 rounded-full bg-white/15 text-sm font-bold">VP / AVP / Head</span>
+        </div>
+      </div>
+      <div class="bg-white/10 backdrop-blur border border-white/20 rounded-3xl p-7">
+        <div class="text-3xl font-black">Dr. J</div>
+        <div class="thai text-slate-200 text-lg mt-2">Enterprise Data, Analytics & AI Transformation Leader</div>
+        <div class="mt-7 grid grid-cols-2 gap-3 text-sm">
+          <div class="bg-white/10 rounded-2xl p-4"><b>16+ yrs</b><br/>Enterprise transformation</div>
+          <div class="bg-white/10 rounded-2xl p-4"><b>2,000+</b><br/>Global users supported</div>
+          <div class="bg-white/10 rounded-2xl p-4"><b>15 sites</b><br/>International scale</div>
+          <div class="bg-white/10 rounded-2xl p-4"><b>PhD</b><br/>Explainable AI</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXEC SUMMARY -->
+  <section class="section">
+    <div class="flex items-center gap-4 mb-7"><div class="gold-line"></div><h2>Executive Summary</h2></div>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="blue-card p-6">
+        <div class="mini-label">English positioning</div>
+        <p class="text-lg mt-3">
+          Dr. Suppakrit is an Enterprise Data, Analytics and AI Transformation Leader with 16+ years of experience turning complex operational data into trusted decision systems and measurable business outcomes.
+        </p>
+        <p class="mt-4">
+          His strongest positioning is not “AI engineer” or “data scientist”, but an executive transformation leader who connects Business Value, Data Foundation, AI Governance, User Adoption and Enterprise Scale.
+        </p>
+      </div>
+      <div class="blue-card p-6 thai">
+        <div class="mini-label">Thai positioning</div>
+        <p class="text-lg mt-3">
+          ดร.ศุภกฤต คือผู้นำด้าน Enterprise Data, Analytics และ AI Transformation ที่มีประสบการณ์กว่า 16 ปีในการเปลี่ยนข้อมูลที่ซับซ้อนให้กลายเป็นระบบตัดสินใจที่น่าเชื่อถือและสร้างผลลัพธ์ทางธุรกิจได้จริง
+        </p>
+        <p class="mt-4">
+          จุดขายหลักไม่ใช่การเป็น AI Engineer หรือ Data Scientist แต่คือการเป็นผู้นำ Transformation ที่เชื่อม Business Value, Data Foundation, AI Governance, User Adoption และ Enterprise Scale เข้าด้วยกัน
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TABLE OF CONTENTS -->
+  <section class="section alt">
+    <div class="flex items-center gap-4 mb-7"><div class="gold-line"></div><h2>Contents</h2></div>
+    <div class="toc grid md:grid-cols-3 gap-8">
+      <div>
+        <a href="#positioning">1. Executive Positioning</a>
+        <a href="#philosophy">2. Operating Philosophy</a>
+        <a href="#timeline">3. Career Narrative Timeline</a>
+        <a href="#priority">4. Interview Priority Ranking</a>
+      </div>
+      <div>
+        <a href="#stories">5. Signature STAR Stories</a>
+        <a href="#qa">6. Master Q&A Bank</a>
+        <a href="#company">7. Company-Specific Strategy</a>
+        <a href="#board">8. Board-Level Simulation</a>
+      </div>
+      <div>
+        <a href="#ninety">9. First 90 Days Plan</a>
+        <a href="#salary">10. Salary & Negotiation</a>
+        <a href="#presence">11. Executive Presence</a>
+        <a href="#podcast">12. NotebookLM / Podcast Prompts</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- POSITIONING -->
+  <section id="positioning" class="section">
+    <div class="flex items-center gap-4 mb-7"><div class="gold-line"></div><h2>1. Executive Positioning</h2></div>
+    <div class="grid md:grid-cols-3 gap-5">
+      <div class="card p-6">
+        <div class="mini-label">One sentence</div>
+        <h3 class="mt-2">Enterprise Data, Analytics & AI Transformation Leader</h3>
+        <p class="thai mt-4">ใช้เป็นแกนหลักทุกครั้งเมื่อแนะนำตัวหรืออธิบายตัวตนทางอาชีพ</p>
+      </div>
+      <div class="card p-6">
+        <div class="mini-label">Core differentiator</div>
+        <h3 class="mt-2">Decision-Making First, AI Second</h3>
+        <p class="thai mt-4">ไม่ได้เริ่มจากโมเดล แต่เริ่มจากปัญหาธุรกิจ ข้อมูล ความน่าเชื่อถือ และการนำไปใช้จริง</p>
+      </div>
+      <div class="card p-6">
+        <div class="mini-label">Executive message</div>
+        <h3 class="mt-2">From Pilot to Enterprise Impact</h3>
+        <p class="thai mt-4">ความท้าทายไม่ใช่การทำ AI Pilot แต่คือการขยายผลให้สร้างคุณค่าในระดับองค์กร</p>
+      </div>
+    </div>
+
+    <div class="mt-8 grid md:grid-cols-2 gap-6">
+      <div class="answer-th thai">
+        <div class="mini-label">30-second Thai bio</div>
+        <p class="mt-3">ผมเป็นผู้นำด้าน Data, Analytics และ AI Transformation ที่ช่วยองค์กรเปลี่ยนข้อมูลซับซ้อนให้กลายเป็นการตัดสินใจที่สร้างผลลัพธ์ทางธุรกิจได้จริง จุดแข็งของผมคือการเชื่อม Business, Data, AI และผู้ใช้งานเข้าด้วยกัน เพื่อให้ AI ไม่หยุดอยู่แค่ Pilot แต่ขยายผลได้ในระดับองค์กร</p>
+      </div>
+      <div class="answer-en">
+        <div class="mini-label">30-second English bio</div>
+        <p class="mt-3">I am a Data, Analytics and AI Transformation leader focused on helping organizations turn complex data into trusted decisions and measurable business outcomes. My strength is connecting business, data, AI and users so that AI moves beyond pilots into enterprise-level impact.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <section id="philosophy" class="section alt">
+    <div class="flex items-center gap-4 mb-7"><div class="gold-line"></div><h2>2. Operating Philosophy</h2></div>
+    <div class="dark-card p-8">
+      <div class="mini-label text-amber-200">Core memory</div>
+      <div class="text-3xl md:text-4xl font-black mt-3">Business Value → Trust → Adoption → Governance → Scale</div>
+      <p class="thai text-slate-200 mt-4 text-lg">ทุกคำตอบควรย้อนกลับมาที่แกนนี้ ไม่ว่าคำถามจะเป็นเรื่อง AI, Governance, Use Case, 90 Days, Resistance หรือ Career Gap</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6 mt-7">
+      <div class="card p-6">
+        <h3>AI Success ≠ Model Accuracy</h3>
+        <p class="thai mt-3">ความแม่นยำของโมเดลสำคัญ แต่ไม่เพียงพอ ถ้าผู้ใช้งานไม่เชื่อ ไม่เข้าใจ และไม่นำไปใช้จริง โมเดลนั้นไม่มีคุณค่าทางธุรกิจ</p>
+      </div>
+      <div class="card p-6">
+        <h3>Data Governance precedes AI Governance</h3>
+        <p class="thai mt-3">ถ้าข้อมูลไม่ถูกต้อง ไม่มีเจ้าของ ไม่โปร่งใส หรือไม่ตรวจสอบได้ AI Governance จะกลายเป็นแค่เอกสาร ไม่ใช่ระบบที่ใช้งานได้จริง</p>
+      </div>
+      <div class="card p-6">
+        <h3>Use Case Selection is Executive Work</h3>
+        <p class="thai mt-3">การเลือก Use Case ไม่ใช่แค่เรื่องเทคนิค แต่เป็นการตัดสินใจด้าน Strategy, Investment, Risk และ Adoption</p>
+      </div>
+      <div class="card p-6">
+        <h3>Adoption is the Real Transformation</h3>
+        <p class="thai mt-3">AI Transformation สำเร็จเมื่อคนเปลี่ยนวิธีทำงาน ไม่ใช่แค่เมื่อโมเดล Deploy เสร็จ</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAREER TIMELINE -->
+  <section id="timeline" class="section">
+    <div class="flex items-center gap-4 mb-7"><div class="gold-line"></div><h2>3. Career Narrative Timeline</h2></div>
+    <div class="space-y-5">
+      <div class="card p-6">
+        <h3>CPF — Operations, Data Discipline & Forecasting</h3>
+        <p class="thai mt-3">เรียนรู้ว่าข้อมูลที่ไม่ถูกต้องทำให้การตัดสินใจผิดพลาดได้จริง โดยเฉพาะในสภาพแวดล้อมที่มีความผันผวนสูง เช่น biological production และ operations planning</p>
+      </div>
+      <div class="card p-6">
+        <h3>Seagate — Enterprise Analytics & Decision Intelligence at Global Scale</h3>
+        <p class="thai mt-3">สร้างและขยาย Analytics Platform และ AI-enabled Decision Systems รองรับ 2,000+ users ใน 15+ global sites พร้อมผลลัพธ์เชิงธุรกิจ เช่น Yield +10%, Testing Cycle Time -20%, Manual Analysis -80%+</p>
+      </div>
+      <div class="card p-6">
+        <h3>PhD — Explainable AI & Trusted Decision Systems</h3>
+        <p class="thai mt-3">ต่อยอดความเชื่อว่า AI ที่อธิบายไม่ได้และตรวจสอบไม่ได้จะยากต่อการนำไปใช้จริงในองค์กร โดยเฉพาะระบบที่เกี่ยวข้องกับการตัดสินใจสำคัญ</p>
+      </div>
+      <div class="card p-6">
+        <h3>2025–2026 — Career Repositioning Toward AI Transformation Leadership</h3>
+        <p class="thai mt-3">ใช้ช่วงเปลี่ยนผ่านเพื่อทบทวนเส้นทางอาชีพ และขยับ positioning จาก Enterprise Analytics Leader ไปสู่ AI Transformation Leader ที่เน้น Strategy, Governance, Adoption และ Business Value</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRIORITY -->
+  <section id="priority" class="section alt">
+    <div class="flex items-center gap-4 mb-7"><div class="gold-line"></div><h2>4. Interview Priority Ranking</h2></div>
+    <div class="grid md:grid-cols-3 gap-5">
+      <div class="card p-6 border-t-8 border-[#0F766E]">
+        <h3>Tier 1 — Selection Questions</h3>
+        <p class="thai text-slate-600 mt-2">คำถามที่ทำให้เขาเลือกคุณ</p>
+        <ol class="thai mt-4 list-decimal ml-5">
+          <li>Q1 Tell me about yourself</li>
+          <li>Q4 Every BU wants AI — who goes first?</li>
+          <li>Q5 CEO asks: what did we get back?</li>
+          <li>Q10 Why True?</li>
+          <li>Q11 What makes you different?</li>
+        </ol>
+      </div>
+      <div class="card p-6 border-t-8 border-[#134E8A]">
+        <h3>Tier 2 — Validation Questions</h3>
+        <p class="thai text-slate-600 mt-2">คำถามที่ยืนยันว่าแนวคิดคุณลึกจริง</p>
+        <ol class="thai mt-4 list-decimal ml-5">
+          <li>Q3 First 90 Days</li>
+          <li>Q6 Why AI transformations fail</li>
+          <li>Q9 AI Governance</li>
+        </ol>
+      </div>
+      <div class="card p-6 border-t-8 border-[#B91C1C]">
+        <h3>Tier 3 — Risk Questions</h3>
+        <p class="thai text-slate-600 mt-2">ตอบดีไม่ได้ชนะงาน แต่ตอบพลาดอาจเสียงาน</p>
+        <ol class="thai mt-4 list-decimal ml-5">
+          <li>Q7 Failed Project</li>
+          <li>Q8 Resistance</li>
+          <li>Q0 Career Gap</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section id="stories" class="section">
+    <div class="flex items-center gap-4 mb-7"><div class="gold-line"></div><h2>5. Signature STAR Stories</h2></div>
+
+    <div class="card p-6 pagebreak">
+      <h3>Story 1 — Vendor Combination Recommendation System</h3>
+      <div class="grid md:grid-cols-5 gap-3 mt-5">
+        <div class="gold-card p-4"><b>Situation</b><p class="thai text-sm mt-2">Yield / quality ผันผวน วิศวกรต้องวิเคราะห์ vendor combination หลายวันหรือหลายสัปดาห์</p></div>
+        <div class="gold-card p-4"><b>Task</b><p class="thai text-sm mt-2">หาวิธีลดเวลาวิเคราะห์และช่วยเลือก combination ที่น่าสนใจเพื่อเพิ่ม Yield</p></div>
+        <div class="gold-card p-4"><b>Action</b><p class="thai text-sm mt-2">สร้าง recommendation system โดยประเมิน Business Value, Data Readiness, Adoption และ Explainability</p></div>
+        <div class="gold-card p-4"><b>Result</b><p class="thai text-sm mt-2">ลด manual analysis, เร่ง decision cycle และสนับสนุน Yield Improvement</p></div>
+        <div class="gold-card p-4"><b>Lesson</b><p class="thai text-sm mt-2">Use Case ที่ดีที่สุดไม่ใช่ AI ซับซ้อนที่สุด แต่คือปัญหาที่ถูกต้องและมีคนใช้จริง</p></div>
+      </div>
+    </div>
+
+    <div class="card p-6 mt-6 pagebreak">
+      <h3>Story 2 — AI Testing Time Reduction Failure</h3>
+      <p class="thai mt-3">ช่วงแรกที่ Seagate มีโครงการใช้ AI ลดเวลาในการทดสอบ แต่ data foundation ยังไม่พร้อม ข้อมูลไม่ครบ ไม่สม่ำเสมอ และไม่ได้ออกแบบเพื่อรองรับ AI-driven decisions ตั้งแต่ต้น บทเรียนคือ AI Readiness ต้องเริ่มจาก Data Readiness และ Transformation ต้องเริ่มจาก Business Problem + Data + Process + Owner + Adoption พร้อมกัน</p>
+    </div>
+
+    <div class="card p-6 mt-6 pagebreak">
+      <h3>Story 3 — Enterprise Analytics Platform at Global Scale</h3>
+      <p class="thai mt-3">สร้างและขยาย Enterprise Analytics Platform ที่รองรับผู้ใช้งานกว่า 2,000 คนใน 15 global sites ทำให้ engineers, managers, directors และ executives มี visibility ที่ดีขึ้น ตัดสินใจเร็วขึ้น และลด manual analysis อย่างมีนัยสำคัญ</p>
+    </div>
+
+    <div class="card p-6 mt-6 pagebreak">
+      <h3>Story 4 — Governance-by-Design in Analytics Systems</h3>
+      <p class="thai mt-3">ระบบ Analytics และ AI ที่ใช้ในการตัดสินใจต้องมี data quality validation, access control, model validation, explainability และ auditability ตั้งแต่ต้น ไม่ใช่เพิ่ม governance ทีหลังเมื่อเกิดปัญหา</p>
+    </div>
+
+    <div class="card p-6 mt-6 pagebreak">
+      <h3>Story 5 — Global Adoption Across Matrix Organizations</h3>
+      <p class="thai mt-3">การทำ platform ให้สำเร็จในองค์กร global ไม่ใช่แค่ deploy ระบบ แต่ต้องสร้างความเชื่อมั่นกับทีม R&D, IT, Reliability, Firmware และ business stakeholders เพื่อให้ adoption เกิดขึ้นจริง</p>
+    </div>
+  </section>
+
+  <!-- QA -->
+  <section id="qa" class="section alt">
+    <div class="flex items-center gap-4 mb-7"><div class="gold-line"></div><h2>6. Executive Interview Master Q&A</h2></div>
+
+    <!-- Q0 -->
+    <article class="card p-6 mb-6 pagebreak">
+      <h3>Q0. You’ve been out of full-time employment for over a year. What have you been doing?</h3>
+      <div class="grid md:grid-cols-2 gap-5 mt-5">
+        <div class="answer-th thai">
+          <p>ผมออกจาก Seagate ในปี 2025 และช่วงแรกมีสถานการณ์ครอบครัวที่ไม่ได้วางแผนไว้ครับ ทำให้ผมต้องใช้เวลาในการดูแลลูกและจัดการเรื่องการศึกษาของเขาเป็นหลัก</p>
+          <p class="mt-3">หลังจากสถานการณ์เริ่มลงตัว ผมใช้เวลาทบทวนเส้นทางอาชีพของตัวเองอย่างจริงจัง เพราะหลังจากทำงานด้าน Enterprise Data และ Analytics มานานกว่า 14 ปี ผมต้องการให้บทบาทถัดไปขยายไปสู่ AI Transformation ในระดับองค์กรมากขึ้น</p>
+          <p class="mt-3">ในช่วงเวลานั้นผมยังติดตามและศึกษาพัฒนาการด้าน AI, Governance และ Enterprise Adoption อย่างต่อเนื่อง รวมถึงพัฒนาแนวคิดและมุมมองของตัวเองเกี่ยวกับการทำ AI Transformation แต่ผมไม่ได้อยู่ในบทบาท full-time หรือมี consulting engagement ขนาดใหญ่ในช่วงนั้นครับ</p>
+          <p class="mt-3">สิ่งที่ผมได้คือความชัดเจนมากขึ้นว่าผมต้องการทำงานแบบไหน และองค์กรแบบไหนที่ผมสามารถสร้างคุณค่าได้มากที่สุด วันนี้ผมพร้อมกลับมาทำงานเต็มเวลา และมองหาโอกาสที่จะนำประสบการณ์ด้าน Data, Analytics และ AI ไปช่วยขับเคลื่อนการเปลี่ยนแปลงในระดับองค์กรจริง ๆ ครับ</p>
+        </div>
+        <div class="answer-en">
+          <p>After leaving Seagate in 2025, I had an unexpected family situation that required me to spend time taking care of my child and planning his education.</p>
+          <p class="mt-3">After that situation became more stable, I used the period to reflect seriously on my next career step. After more than 14 years in enterprise data and analytics, I wanted my next role to move further into enterprise-level AI transformation.</p>
+          <p class="mt-3">During that time, I continued following developments in AI, governance, and enterprise adoption, and developed my own perspective on AI transformation. I was not in a full-time corporate role or a large consulting engagement during that period.</p>
+          <p class="mt-3">What I gained was clarity on the kind of role and organization where I can create the most value. Today, I am fully ready to return to a full-time role and bring my experience in data, analytics, and AI to drive enterprise transformation.</p>
+        </div>
+      </div>
+      <div class="risk thai mt-5"><b>Do not overclaim:</b> อย่าพูดว่ามี consulting client ใหญ่หรือ framework ถูกนำไปใช้จริง ถ้าไม่มีหลักฐานรองรับ</div>
+    </article>
+
+    <!-- Q1 -->
+    <article class="card p-6 mb-6 pagebreak">
+      <h3>Q1. Tell me about yourself / Walk me through your background.</h3>
+      <div class="grid md:grid-cols-2 gap-5 mt-5">
+        <div class="answer-th thai">
+          <p>ตลอด 16 ปีที่ผ่านมา ผมทำงานอยู่ในจุดเชื่อมระหว่าง Data, Analytics, AI และ Business Transformation โดยมีบทบาทหลักในการช่วยองค์กรเปลี่ยนข้อมูลที่ซับซ้อนให้กลายเป็นการตัดสินใจที่สร้างผลลัพธ์ทางธุรกิจได้จริง</p>
+          <p class="mt-3">ที่ Seagate ผมสร้างและขยาย Enterprise Analytics Platform ที่รองรับผู้ใช้งานกว่า 2,000 คนใน 15 ไซต์ทั่วโลก งานนี้ไม่ได้มีแค่การสร้างระบบ แต่ต้องเลือกให้ถูกว่าจะนำ AI ไปสร้างคุณค่าทางธุรกิจตรงจุดไหน ควรลงทุนกับ use case ใดก่อน มี governance แบบไหน และทำยังไงให้ทีมงานทั่วโลกนำไปใช้ได้จริง ผลลัพธ์ที่ได้คือสามารถเพิ่ม yield ได้ 10% ลดเวลาในการทดสอบลง 20% และลดเวลาในการทำ manual analysis ลงกว่า 80%</p>
+          <p class="mt-3">จากประสบการณ์ทั้งในภาคอุตสาหกรรมและงานวิจัยทำให้ผมเชื่อว่า ความสำเร็จของ AI ไม่ได้มาจากความแม่นยำของโมเดลเพียงอย่างเดียว แต่ต้องมาจากความเชื่อมั่น การยอมรับ และผลลัพธ์ทางธุรกิจที่เกิดขึ้นจริงด้วย</p>
+          <p class="mt-3">สิ่งที่ดึงดูดผมมาที่นี่คือขนาดขององค์กรและความจริงจังในการขับเคลื่อน AI Transformation ผมเชื่อว่าหลายองค์กรสามารถใช้ AI สร้างโครงการนำร่องที่น่าสนใจได้ แต่ความท้าทายที่แท้จริงคือการขยายผลในระดับองค์กร ซึ่งเป็นสิ่งที่ผมทำมาตลอดอาชีพ ผ่านการผสาน strategy, governance และ adoption ให้ทำงานร่วมกันได้จริงครับ</p>
+        </div>
+        <div class="answer-en">
+          <p>Over the past 16 years, I have worked at the intersection of data, analytics, AI, and business transformation, helping organizations turn complex data into better decisions that create measurable business outcomes.</p>
+          <p class="mt-3">At Seagate, I built and scaled enterprise analytics platforms supporting more than 2,000 users across 15 global sites. The work was not only about building systems. It required deciding where AI could create business value, which use cases should be prioritized, what governance was needed, and how to drive global adoption. The outcomes included a 10% yield improvement, a 20% reduction in testing cycle time, and more than 80% reduction in manual analysis effort.</p>
+          <p class="mt-3">My experience in both industry and research has shaped my belief that AI success is not measured by model accuracy alone. It must also be measured by trust, adoption, and real business outcomes.</p>
+          <p class="mt-3">What attracts me to this role is the scale of the organization and the seriousness of its AI transformation agenda. Many organizations can create interesting AI pilots, but the real challenge is scaling AI into enterprise-level impact. That is the kind of work I have built my career around: making strategy, governance, and adoption work together.</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- Q2-Q12 concise but complete -->
+    <article class="card p-6 mb-6 pagebreak">
+      <h3>Q2. How do you prioritize AI use cases?</h3>
+      <div class="grid md:grid-cols-2 gap-5 mt-5">
+        <div class="answer-th thai"><p>ผมจะไม่เริ่มจากคำถามว่า “เราจะใช้ AI ทำอะไรได้บ้าง” แต่จะเริ่มจาก “ปัญหาธุรกิจที่สำคัญที่สุดคืออะไร” จากนั้นจึงประเมิน use case ใน 4 มิติ: Business Value, Feasibility, Governance และ Adoption ผมจะไม่เลือกจากมูลค่าสูงสุดอย่างเดียว เพราะบาง use case มี value สูงแต่ data หรือ adoption ยังไม่พร้อม ช่วงแรกผมจะเลือก use case ที่มีคุณค่าชัดเจน ทำได้จริง และสร้าง quick win เพื่อสร้างแรงส่งให้ transformation ทั้งองค์กรครับ</p></div>
+        <div class="answer-en"><p>I would not start by asking, “What can we do with AI?” I would start with the most important business problems. Then I evaluate use cases across business value, feasibility, governance, and adoption. I would not prioritize based on theoretical value alone. Early on, I would select use cases with clear value, realistic feasibility, and the potential to create quick wins that build momentum.</p></div>
+      </div>
+    </article>
+
+    <article class="card p-6 mb-6 pagebreak">
+      <h3>Q3. What would you do in your first 90 days?</h3>
+      <table class="thai mt-5">
+        <tr><th>ช่วงเวลา</th><th>เป้าหมาย</th><th>Output</th></tr>
+        <tr><td>0–30 วัน</td><td>เข้าใจ Business Priorities, AI Portfolio, Data Readiness และ Stakeholders</td><td>AI Opportunity & Readiness Assessment</td></tr>
+        <tr><td>31–60 วัน</td><td>จัดลำดับ Use Cases ร่วมกับ Business และ Technology</td><td>Prioritized AI Roadmap + Governance Criteria</td></tr>
+        <tr><td>61–90 วัน</td><td>เริ่ม 1–2 Quick Wins ที่วัดผลได้</td><td>First Measurable Business Impact</td></tr>
+      </table>
+    </article>
+
+    <article class="card p-6 mb-6 pagebreak">
+      <h3>Q4. Every BU wants AI. Who goes first?</h3>
+      <div class="grid md:grid-cols-2 gap-5 mt-5">
+        <div class="answer-th thai"><p>ผมจะไม่เลือกจาก business value อย่างเดียว เพราะ use case ที่มูลค่าสูงที่สุดอาจไม่ใช่ use case ที่สร้างผลลัพธ์ได้เร็วที่สุด ผมจะใช้ business value, feasibility, adoption และ governance ร่วมกัน ถ้า BU หนึ่ง value สูงแต่ data ยังไม่พร้อม ขณะที่อีก BU value รองลงมาแต่ทำได้เร็วและมี owner ชัดเจน ผมอาจเลือก use case หลังเป็น quick win ก่อน และวาง use case แรกเป็น strategic roadmap ระยะต่อไปครับ</p></div>
+        <div class="answer-en"><p>I would not select based on business value alone. The highest-value use case may not create impact the fastest. I would evaluate business value, feasibility, adoption, and governance together. If one BU has high value but poor data readiness, while another has slightly lower value but clear ownership and faster feasibility, I may choose the second as a quick win and place the first into the strategic roadmap.</p></div>
+      </div>
+    </article>
+
+    <article class="card p-6 mb-6 pagebreak">
+      <h3>Q5. CEO asks: “We invested in AI. What did we get back?”</h3>
+      <div class="grid md:grid-cols-2 gap-5 mt-5">
+        <div class="answer-th thai"><p>ผมจะไม่ตอบด้วยจำนวนโมเดลหรือ pilot ที่สร้าง แต่จะตอบด้วย 3 เรื่อง: Business Outcome, Capability และ Scale ผลลัพธ์ต้องวัดได้ เช่น รายได้เพิ่ม ต้นทุนลด ประสิทธิภาพดีขึ้น หรือ customer experience ดีขึ้น อีกด้านคือองค์กรได้สร้าง data foundation, governance, operating model หรือทีมที่ต่อยอด use case อื่นได้หรือไม่ ถ้า AI หนึ่งโครงการสำเร็จแต่ขยายผลไม่ได้ ผมยังไม่ถือว่าเป็น AI Transformation ที่สำเร็จครับ</p></div>
+        <div class="answer-en"><p>I would not answer with the number of models or pilots. I would answer across three dimensions: business outcomes, new organizational capability, and scalability. Success should include measurable impact, reusable data and governance foundations, and the ability to scale across use cases and business units.</p></div>
+      </div>
+    </article>
+
+    <article class="card p-6 mb-6 pagebreak">
+      <h3>Q6. Why do AI transformations fail?</h3>
+      <div class="grid md:grid-cols-2 gap-5 mt-5">
+        <div class="answer-th thai"><p>ส่วนใหญ่ไม่ได้ล้มเหลวเพราะเทคโนโลยี แต่เพราะคน ข้อมูล และ alignment ขององค์กร ผู้ใช้งานไม่เชื่อผลลัพธ์ ข้อมูลกระจัดกระจาย owner ไม่ชัด และแต่ละ BU มีเป้าหมายของตัวเอง AI Transformation สำเร็จได้เมื่อ Technology, Governance และ Adoption เดินไปพร้อมกันครับ</p></div>
+        <div class="answer-en"><p>Most AI transformations fail not because of technology alone, but because of people, data, and organizational alignment. Users may not trust the output, data may be fragmented, and business ownership may be unclear. AI succeeds when technology, governance, and adoption move together.</p></div>
+      </div>
+    </article>
+
+    <article class="card p-6 mb-6 pagebreak">
+      <h3>Q7. Tell me about a failed project.</h3>
+      <div class="grid md:grid-cols-2 gap-5 mt-5">
+        <div class="answer-th thai"><p>ช่วงแรกที่ Seagate มีโครงการนำ AI มาช่วยลดเวลาในการทดสอบ โครงการมีเป้าหมายดีและมีหลายฝ่ายเกี่ยวข้อง แต่ไม่สามารถขยายผลได้ตามที่คาดหวัง บทเรียนคือเราให้ความสำคัญกับโมเดลและผลลัพธ์ปลายทางมากกว่าความพร้อมของ data foundation ข้อมูลยังไม่ครบและไม่ถูกออกแบบเพื่อรองรับ AI-driven decisions ตั้งแต่ต้น เหตุการณ์นี้ทำให้ผมเชื่อว่า AI readiness ต้องเริ่มจาก data readiness ก่อนครับ</p></div>
+        <div class="answer-en"><p>Early at Seagate, there was an AI initiative to reduce product testing time. The objective was strong, but it did not scale as expected. The lesson was that we focused too much on the model and target outcome, but not enough on data readiness. That experience shaped my belief that AI readiness must start with data readiness.</p></div>
+      </div>
+    </article>
+
+    <article class="card p-6 mb-6 pagebreak">
+      <h3>Q8. How do you handle resistance from business teams?</h3>
+      <div class="grid md:grid-cols-2 gap-5 mt-5">
+        <div class="answer-th thai"><p>ผมมองว่าคนส่วนใหญ่ไม่ได้ต่อต้าน AI แต่ต่อต้านการเปลี่ยนวิธีทำงาน หรือกังวลว่า AI จะเพิ่มภาระ ลดอำนาจการตัดสินใจ หรือแย่งงาน วิธีของผมคือเริ่มจาก pain point ที่ผู้ใช้เจอจริง ให้เขามีส่วนร่วมตั้งแต่ต้น และทำให้เห็นว่า AI ช่วยลดภาระหรือเพิ่มคุณภาพการตัดสินใจอย่างไรครับ</p></div>
+        <div class="answer-en"><p>Most people do not resist AI itself; they resist changes to how they work. My approach is to start from real user pain points, involve users early, and show how AI reduces burden or improves decision quality. Adoption must be built with users, not pushed down from technology teams.</p></div>
+      </div>
+    </article>
+
+    <article class="card p-6 mb-6 pagebreak">
+      <h3>Q9. What is your view on AI Governance?</h3>
+      <div class="grid md:grid-cols-2 gap-5 mt-5">
+        <div class="answer-th thai"><p>AI Governance ไม่ควรเริ่มจาก policy อย่างเดียว แต่ต้องเริ่มจากการออกแบบระบบให้ตรวจสอบได้ตั้งแต่ต้น พื้นฐานที่สุดคือ Data Governance จากนั้นจึงเป็น Application Governance, Model Governance และ System Governance เช่น data quality validation, access control, model validation, explainability, auditability และ change control Governance ที่ดีต้องถูกฝังในระบบและวิธีทำงานจริงครับ</p></div>
+        <div class="answer-en"><p>AI governance should not start from policy alone. It should start from designing systems that are auditable from the beginning. The foundation is data governance, followed by application, model, and system governance. Good governance must be embedded into the systems and working processes people actually use.</p></div>
+      </div>
+    </article>
+
+    <article class="card p-6 mb-6 pagebreak">
+      <h3>Q10. Why True?</h3>
+      <div class="grid md:grid-cols-2 gap-5 mt-5">
+        <div class="answer-th thai"><p>สิ่งที่ดึงดูดผมเกี่ยวกับ True คือ scale ขององค์กรและความจริงจังในการขับเคลื่อน AI Transformation True เป็นองค์กรที่ AI สามารถสร้างผลกระทบได้หลายมิติพร้อมกัน ทั้ง customer experience, operations, productivity และการตัดสินใจในระดับ business unit สิ่งที่ผมสนใจไม่ใช่แค่การทำ AI project แต่คือการทำให้ AI จาก pilot ขยายผลเป็น capability ระดับองค์กรได้จริงครับ</p></div>
+        <div class="answer-en"><p>What attracts me to True is its scale and seriousness about AI transformation. True is an organization where AI can impact customer experience, operations, productivity, and business-unit decision-making. What interests me is not just building AI projects, but helping AI move from pilots into enterprise-level capability.</p></div>
+      </div>
+    </article>
+
+    <article class="card p-6 mb-6 pagebreak">
+      <h3>Q11. What makes you different from other AI leaders?</h3>
+      <div class="grid md:grid-cols-2 gap-5 mt-5">
+        <div class="answer-th thai"><p>ผมไม่ได้เริ่มต้นจากการเป็น AI Specialist แต่เติบโตมาจากการแก้ปัญหาทางธุรกิจด้วยข้อมูลและการตัดสินใจ ตลอด 16 ปีที่ผ่านมา ผมเห็นทั้งโครงการที่สำเร็จและล้มเหลว และบทเรียนสำคัญคือ AI ไม่ค่อยล้มเหลวเพราะโมเดลไม่ดี แต่ล้มเหลวเพราะองค์กรไม่พร้อมใช้งานมัน ดังนั้นเวลาผมมอง AI ผมจะมอง Business Value, Governance และ Adoption ก่อน Technology เสมอครับ</p></div>
+        <div class="answer-en"><p>I did not start as an AI specialist. I grew from solving business problems through data and decision-making. Over 16 years, I have seen both successful and failed initiatives. My key lesson is that AI rarely fails only because of the model; it fails because the organization is not ready to use it. That is why I look at business value, governance, and adoption before technology.</p></div>
+      </div>
+      <div class="win thai mt-5"><b>Why this wins:</b> คำตอบนี้เป็น insight ไม่ใช่ resume reading และแยกคุณออกจาก AI Engineer / Model Builder</div>
+    </article>
+
+    <article class="card p-6 mb-6 pagebreak">
+      <h3>Q12. Biggest challenge for AI transformation in a large enterprise?</h3>
+      <div class="grid md:grid-cols-2 gap-5 mt-5">
+        <div class="answer-th thai"><p>สำหรับองค์กรขนาดใหญ่ ความท้าทายไม่ใช่การหา AI use case เพราะองค์กรใหญ่มี use case มากกว่าที่จะทำได้อยู่แล้ว ความท้าทายคือการจัดลำดับความสำคัญและทำให้แต่ละ business unit ใช้กรอบการตัดสินใจเดียวกัน ถ้าไม่มี data foundation, governance และ operating model ที่ชัดเจน AI จะกลายเป็นโครงการย่อยจำนวนมากที่สร้างผลเฉพาะจุด แต่ไม่สามารถขยายเป็น capability ระดับองค์กรได้ครับ</p></div>
+        <div class="answer-en"><p>In a large enterprise, the challenge is not finding AI use cases. Large organizations usually have more use cases than they can execute. The real challenge is prioritization and alignment across business units. Without clear data foundations, governance, and operating models, AI becomes a collection of local projects rather than an enterprise capability.</p></div>
+      </div>
+    </article>
+  </section>
+
+  <!-- COMPANY -->
+  <section id="company" class="section">
+    <div class="flex items-center gap-4 mb-7"><div class="gold-line"></div><h2>7. Company-Specific Strategy</h2></div>
+    <div class="grid md:grid-cols-3 gap-5">
+      <div class="card p-6">
+        <h3>True</h3>
+        <ul class="thai mt-3 list-disc ml-5">
+          <li>AI Transformation at enterprise scale</li>
+          <li>Cross-BU prioritization</li>
+          <li>Responsible AI / Governance</li>
+          <li>From pilot to measurable business impact</li>
+        </ul>
+      </div>
+      <div class="card p-6">
+        <h3>CMG</h3>
+        <ul class="thai mt-3 list-disc ml-5">
+          <li>Single Source of Truth</li>
+          <li>Retail analytics / customer insight</li>
+          <li>Data platform modernization</li>
+          <li>AI enablement for commercial decisions</li>
+        </ul>
+      </div>
+      <div class="card p-6">
+        <h3>SCG</h3>
+        <ul class="thai mt-3 list-disc ml-5">
+          <li>Industrial transformation</li>
+          <li>Supply chain / operations analytics</li>
+          <li>AI governance in high-stakes environments</li>
+          <li>Manufacturing intelligence</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOARD -->
+  <section id="board" class="section alt">
+    <div class="flex items-center gap-4 mb-7"><div class="gold-line"></div><h2>8. Board-Level Simulation Questions</h2></div>
+    <div class="grid md:grid-cols-2 gap-5">
+      <div class="card p-6"><h3>If you had 100M THB for AI, how would you allocate it?</h3><p class="thai mt-3">ไม่ลงทั้งหมดกับ model หรือ vendor แต่แบ่งเป็น data foundation, high-value use cases, governance, adoption และ capability building</p></div>
+      <div class="card p-6"><h3>How do you manage AI risk?</h3><p class="thai mt-3">เริ่มจาก data governance, access control, model validation, explainability, auditability และ business owner accountability</p></div>
+      <div class="card p-6"><h3>How do you stop AI from becoming scattered pilots?</h3><p class="thai mt-3">ต้องมี central operating model, use case prioritization criteria, governance council และ value tracking</p></div>
+      <div class="card p-6"><h3>What would make you say no to an AI project?</h3><p class="thai mt-3">ถ้า business owner ไม่ชัด, data ไม่พร้อม, governance risk สูง หรือไม่มี adoption path ที่ชัดเจน</p></div>
+    </div>
+  </section>
+
+  <!-- 90 DAY -->
+  <section id="ninety" class="section">
+    <div class="flex items-center gap-4 mb-7"><div class="gold-line"></div><h2>9. First 90 Days Plan</h2></div>
+    <table>
+      <tr><th>Phase</th><th>Executive Focus</th><th>Actions</th><th>Deliverables</th></tr>
+      <tr><td>0–30</td><td>Assess</td><td>Interview sponsors, BU heads, data teams, technology teams; review AI portfolio and data readiness</td><td>AI Opportunity & Readiness Assessment</td></tr>
+      <tr><td>31–60</td><td>Prioritize</td><td>Rank use cases by value, feasibility, governance and adoption; align business and technology</td><td>Prioritized AI Roadmap + Success Metrics</td></tr>
+      <tr><td>61–90</td><td>Execute</td><td>Launch 1–2 quick wins; track impact; communicate learning</td><td>First Measurable Business Impact + Scale Plan</td></tr>
+    </table>
+  </section>
+
+  <!-- SALARY -->
+  <section id="salary" class="section alt">
+    <div class="flex items-center gap-4 mb-7"><div class="gold-line"></div><h2>10. Salary & Negotiation Strategy</h2></div>
+    <div class="grid md:grid-cols-2 gap-5">
+      <div class="card p-6 thai">
+        <h3>หลักคิด</h3>
+        <p class="mt-3">อย่าเริ่มจากตัวเลข ให้เริ่มจาก scope, responsibility, enterprise impact และ compensation structure ทั้งหมด</p>
+      </div>
+      <div class="card p-6">
+        <h3>Suggested Line</h3>
+        <p class="mt-3">“My initial expectation was based on the information available. I would be happy to discuss the full scope, level, responsibilities, and total compensation package if we move forward.”</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRESENCE -->
+  <section id="presence" class="section">
+    <div class="flex items-center gap-4 mb-7"><div class="gold-line"></div><h2>11. Executive Presence Guide</h2></div>
+    <div class="grid md:grid-cols-4 gap-4">
+      <div class="card p-5"><h3>Lead with thesis</h3><p class="thai">ตอบด้วยแกนคิดก่อนเล่ารายละเอียด</p></div>
+      <div class="card p-5"><h3>Use numbers selectively</h3><p class="thai">ใช้ตัวเลขเพื่อพิสูจน์ ไม่ใช่ถมข้อมูล</p></div>
+      <div class="card p-5"><h3>Avoid over-technical detail</h3><p class="thai">VP ต้องขาย decision logic ไม่ใช่ algorithm</p></div>
+      <div class="card p-5"><h3>Speak in layers</h3><p class="thai">30 วินาที / 90 วินาที / 3 นาที</p></div>
+    </div>
+  </section>
+
+  <!-- PODCAST -->
+  <section id="podcast" class="section alt">
+    <div class="flex items-center gap-4 mb-7"><div class="gold-line"></div><h2>12. NotebookLM / Podcast Prompts</h2></div>
+    <div class="card p-6">
+      <h3>Mock Interview Prompt</h3>
+      <pre style="white-space:pre-wrap;background:#0f172a;color:#e2e8f0;padding:20px;border-radius:14px;overflow:auto">Act as a Senior Vice President interviewing Dr. J for a VP-level AI Transformation role.
+
+Ask one question at a time.
+Challenge assumptions.
+Ask realistic follow-up questions.
+Focus on:
+- Career gap
+- Tell me about yourself
+- Why True
+- AI use case prioritization
+- 90-day plan
+- AI governance
+- AI failure
+- Resistance and change management
+- CEO ROI questions
+- Cross-BU alignment
+
+Make the interview realistic, difficult and executive-level.</pre>
+    </div>
+  </section>
+
+  <!-- FINAL CHECKLIST -->
+  <section class="section">
+    <div class="flex items-center gap-4 mb-7"><div class="gold-line"></div><h2>Final Interview Checklist</h2></div>
+    <div class="grid md:grid-cols-3 gap-5">
+      <div class="win thai"><b>24 ชั่วโมงก่อนสัมภาษณ์</b><br/>ซ้อม Tier 1, อ่าน JD, ทบทวน 3 signature stories</div>
+      <div class="win thai"><b>1 ชั่วโมงก่อนสัมภาษณ์</b><br/>ทบทวน Core Philosophy และ Q0 Career Gap</div>
+      <div class="win thai"><b>5 นาทีก่อนเริ่ม</b><br/>จำแค่ประโยคเดียว: Business Value → Trust → Adoption → Governance → Scale</div>
+    </div>
+  </section>
+
+  <footer class="section" style="background:#0B2545;color:white;border-bottom:none">
+    <h2 style="color:white">Executive Closing Statement</h2>
+    <p class="thai text-lg mt-4">เส้นทางอาชีพของผมคือการเปลี่ยนข้อมูลให้กลายเป็นการตัดสินใจ และเปลี่ยนการตัดสินใจให้กลายเป็นผลลัพธ์ทางธุรกิจ ผมเชื่อว่าเฟสถัดไปของ AI ไม่ใช่แค่เทคโนโลยี แต่คือความสามารถขององค์กรในการผสาน Strategy, Governance และ Adoption เพื่อสร้าง Impact ในระดับ Enterprise</p>
+  </footer>
+</main>
+</body>
+</html>
